@@ -1,32 +1,27 @@
-<img src="images/morph.svg" alt="Morph, the CityMorphics guide" width="120">
+**English** · [Türkçe](README.tr.md)
 
-# CityMorphics
+![CityMorphics 3.4: a first look at any urban site, in six steps](images/en-0.jpg)
 
-A first look at any urban site, on a map. CityMorphics turns open data into indicators, maps and reports, and shows the source and limits of each one. It does not give a site a score.
+![Step 1, choose a place: draw a box or a polygon, or import your own file](images/en-1.jpg)
 
-**Version 3.4 is here.** See [what is new](../../releases/latest).
+![Step 2, see how it is built: 507 mapped buildings, 16.5% of ground built on, 51.9% mapped green space and 14.1 km of streets in the example](images/en-2.jpg)
 
-![Yearly sun on the Sample Area in Ankara](images/harita.png)
+![Step 3, find the sun and wind: yearly sun on each slope and mean wind](images/en-3.jpg)
 
-## What it does
+![Step 4, cut a section: the ground, buildings and streets along a line](images/en-4.jpg)
 
-- **Built form:** building density, heights, volume and settlement type
-- **Streets and open space:** green space and street network
-- **People and services:** modelled population, health, education and public transport
-- **Ground and climate:** elevation, slope, direction of slopes, sun and wind
-- **3D map:** hours of sun on walls and roofs, and the effect of a new building
-- **Reports:** project reports and A3 sheets as PDF, PNG or JPEG
+![Step 5, follow the sun in 3D: hours of sun on walls and roofs on 21 June](images/en-5.jpg)
 
-![Sample Area in the 3D map](images/3d.png)
+![Step 6, share the result: a project report or an A3 sheet](images/en-6.jpg)
+
+## About
+
+CityMorphics turns open data into indicators, maps and reports, and shows the source and limits of each one. It does not give a site a score. See [what is new in 3.4](../../releases/latest).
 
 Results are for a first look. They are not engineering, zoning or legal advice.
-
-## Türkçe
-
-CityMorphics, haritada seçtiğin bir alanı açık verilerle inceler: yapılaşma, sokaklar, yeşil alan, nüfus, ulaşım, eğim, güneş ve rüzgâr. Her sonucun kaynağını ve sınırlarını gösterir, 3B harita ve rapor üretir. Alanlara puan vermez.
 
 ## Source code
 
 CityMorphics is not open source since version 3, and its code is not in this repository. The texts, pictures and the character Morph are © 2026 CityMorphics, all rights reserved.
 
-Map data in the pictures: © OpenStreetMap contributors (ODbL), Microsoft building footprints (ODbL), GHSL (© European Union, CC BY 4.0), Copernicus DEM, NASA POWER. Most building heights in the 3D picture are estimates and its roof colours are illustrative.
+Data in the pictures: © OpenStreetMap contributors (ODbL), Microsoft building footprints (ODbL), GHSL (© European Union, CC BY 4.0), Copernicus WorldDEM-30 (© DLR, Airbus; EU, ESA), modified, NASA POWER and Global Wind Atlas (CC BY 4.0). Most building heights are estimates and roof colours are illustrative.
